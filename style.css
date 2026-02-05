@@ -1,0 +1,615 @@
+:root {
+    --morado: #4f4aa6;
+    --verde: #48ca95;
+    --blanco: #f7f7f7;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Poppins;
+}
+
+@font-face {
+    font-family: Poppins;
+    src: url(RecursosTallerBootcamp/recursos/fonts/Poppins-Regular.ttf);
+}
+
+@font-face {
+    font-family: Poppins-bold ;
+    src: url(RecursosTallerBootcamp/recursos/fonts/Poppins-Bold.ttf);
+}
+
+@font-face {
+    font-family: Poppins-ExtraBold;
+    src: url(RecursosTallerBootcamp/recursos/fonts/Poppins-ExtraBold.ttf);
+}
+
+/*header*/
+header {
+    background-image:url(RecursosTallerBootcamp/recursos/images/banner.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    min-height: 95vh;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    padding-right: 40px;
+    padding-left: 35px;
+}
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+}
+
+.logo {
+    width: 62px;
+    height: 65px;
+    background-size:auto;
+}
+
+nav ul li {
+    padding: 10px;
+    color: var(--blanco);
+    margin: 10px;
+}
+
+
+nav ul li a{
+    color: var(--blanco);
+    text-decoration: none;
+    font-family: Poppins;
+    font-size: 13px;
+}
+
+
+nav ul li a:hover {
+    color: var(--verde);
+}
+
+.selected {
+    color: var(--verde);
+}
+
+.menu-icon {
+    display: none;
+}
+
+@media(max-width:900px){
+    .menu-icon {
+        display: flex;
+    }
+    .menu {
+        display: none;
+    }
+}
+
+@media(max-width:1111px) {
+    .header-contet{
+        display: flex;
+        flex-direction: column;
+    }
+    .header-content-text {
+        margin-left: 15px;
+        margin-bottom: 40px;
+    }
+    .imagen-pct{
+        width: 100px
+    }
+}
+
+.header-contet {
+    display: flex;
+    justify-content: center;
+    margin-top: 90px;
+    margin-bottom: 100px;
+}
+
+.header-content-text{
+    max-width: 500px;
+    color: var(--blanco);
+    display: flex;
+    flex-direction: column;
+    align-items:baseline;
+}
+
+.header-content-text h3 {
+    font-size: 35px;
+}
+
+.header-content-text h1 {
+    font-size: 64px;
+    font-family: Poppins-ExtraBold;
+}
+
+.header-content-text p {
+    margin: 15px;
+    font-size: 13px;
+}
+
+
+.botones {
+    margin-top: 40px;
+}
+
+.buynow {    
+    border: 2px solid white;
+    padding: 10px 60px;
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.buynow:hover {
+    background-color: var(--verde);
+    border: 2px solid var(--verde);
+}
+
+.imagen-pct {
+    width: 500px;
+    height: 200px;
+}
+
+/*FIRST SECTION*/
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 98vw;
+}
+
+.tarjeta {
+    /*display: flex;*/
+    padding: 15px;
+    border: 1px solid var(--verde);
+    border-radius: 13px;
+    width: 265px;
+    height: 365px;
+    margin: 30px 13px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.tarjeta h1 {
+    font-size: 15px;
+    font-family: Poppins-Bold;
+    margin: 15px;
+}
+.tarjeta p {
+    text-align: center;
+    font-size: 14px;
+}
+.tarjetas img {
+    width: 90px;
+    height: 85px;
+}
+
+@media(max-width:800px) {
+    .tarjetas {
+        flex-direction: column;
+    }
+    .tarjeta {
+        width: 90vw;
+        height: 300px;
+    }
+
+}
+
+.separacion { 
+    background-color: white;
+    height: 65px;
+}
+/*SECOND SECTION*/
+.productos {
+    background-color: var(--blanco);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.productos div h1 {
+    font-family: Poppins-Bold;
+    font-size: 30px;
+    border-bottom: 1px solid var(--verde);
+    margin: 60px;
+}
+
+.producto {
+    justify-content: center;
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    width: 60%;
+    margin-bottom: 60px;
+}
+
+.objetos {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 95px;
+    margin: 0px 50px;
+}
+
+.objetos h5{
+    background-color: #252525;
+    color: white;
+    width: 150px;
+    text-align: center;
+    padding: 5px;
+}
+.objetos img {
+    width:170px ;
+}
+
+.seemore {    
+    border: 2px solid var(--verde);
+    padding: 10px 60px;
+    color: var(--verde);
+    text-decoration: none;
+    margin: 70px 0px 70px;
+    display: flex;
+}
+
+.seemore:hover {
+    background-color: var(--morado);
+    border: 2px solid var(--morado);
+    color: white;
+}
+
+.hola {
+    display: flex;
+    flex-direction: column;
+}
+
+@media(max-width:1111px){
+    .producto {
+        width: 100%;
+    }
+    .objetos {
+        margin: 0px 90px;
+    }
+}
+
+/*THIRD SECTION*/
+
+.oferta {
+    background-color: var(--morado);
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.oferta div {
+    display: flex;
+}
+
+.texto-oferta {
+    display: flex;
+    flex-direction: column;
+}
+
+.oferta h4 {
+    color: #f7f7f7;
+    font-size: 25px;
+}
+
+.oferta h1 {
+    color: var(--blanco);
+    font-size: 55px;
+}
+
+
+.boton-oferta {
+    margin-top: 40px;
+}
+
+.shopnow {    
+    border: 2px solid white;
+    padding: 10px 50px;
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+}
+
+.shopnow:hover {
+    background-color: var(--verde);
+    border: 2px solid var(--verde);
+}
+
+.oferta img {
+    width: 500px;
+    display: flex;
+    padding: 40px;
+}
+
+@media(max-width:1111px) {
+    .oferta {
+        padding: 50px;
+    }
+    .oferta div {
+        display: flex;
+        flex-direction: column;
+        margin: 20px;
+        align-items: center;
+        width: 100%;
+    }
+}
+
+/*FOURTH SECTION*/
+
+
+.comentarios {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.comentarios div h1 {
+    font-family: Poppins-Bold;
+    font-size: 30px;
+    border-bottom: 1px solid var(--verde);
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    margin: 50px 0px 30px;
+}
+
+.comentario {
+    width: 45%;
+    align-items: center;
+}
+
+.comentario h4 {
+    margin: 10px 0px;
+    font-size: 20px;
+}
+.comentario img {
+    width: 30px;
+}
+
+.comentario p { 
+    margin: 10px 0px 100px;
+    font-size: 15px;
+}
+
+
+@media(max-width:1111px) {
+    .comentario {
+        width: 80%;
+    }
+}
+
+@media(max-width:800px){
+    .comentarios div h1 {
+        font-size: 25px;
+        width: 250px;
+    }
+}
+
+/*FIVE SECTION*/
+.contact {
+    background-image: url(RecursosTallerBootcamp/recursos/images/contact_g.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 0px;
+    
+}
+
+.contact h3 {
+    color: var(--blanco);
+    font-family: Poppins-Bold;
+    font-size: 30px;
+    border-bottom: 2px solid var(--blanco);
+    width: 250px;
+    display: flex;
+    justify-content: center;
+    margin: 50px 0px 30px;
+}
+
+.contact form {
+    border: 2px solid var(--blanco);
+    padding: 50px;
+    width: 650px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-input {
+    margin: 10px;
+    background-color: transparent;
+    border: 2px solid var(--blanco);
+    box-shadow: none;
+    color: var(--blanco);
+    padding: 10px;
+    width: 100%;
+}
+
+::placeholder {
+    color: var(--blanco);
+}
+
+::-moz-placeholder {
+    color: var(--blanco);
+}
+
+
+.contact-text {
+    margin: 10px;
+    background-color: transparent;
+    border: 2px solid var(--blanco);
+    box-shadow: none;
+    color: var(--blanco);
+    padding: 10px;
+    resize: none;
+    height: 90px;
+    width: 100%;
+}
+
+.contact-btn {
+    font-family: Poppins-Bold;
+    font-size: 15px;
+    border: 2px solid var(--verde);
+    border-radius: 30px;
+    padding: 10px 60px;
+    color: var(--blanco);
+    background-color: var(--verde);
+    text-decoration: none;
+    margin: 40px 0px 20px;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+}
+
+
+.contact-btn:hover {
+    background-color: var(--blanco);
+    border: 2px solid var(--blanco);
+    color: var(--verde);
+}
+
+@media (max-width:1000px){
+    .contact form {
+        width: 450px;
+        padding: 40px 20px;
+    }
+    .contact h3 {
+        font-size: 25px;
+    }
+}
+
+/*FOOTER*/
+
+footer {
+    border-top: 1px solid var(--blanco);
+    background-image: url(RecursosTallerBootcamp/recursos/images/footer.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.copyright {
+    border-top: 1px solid var(--blanco);
+    color: var(--blanco);
+    padding: 10px;
+    margin: 10px;
+    width: 85%;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-content {
+    width: 60%;
+    display: flex;
+    flex-direction: row;
+    margin: 60px 0px;
+    justify-content: center;
+}
+
+.redes a{
+    color: var(--blanco);
+    font-size: large;
+    font-size: 30px;
+    margin: 3px;
+}
+
+.divisiones{
+    width: 200px;
+    margin: 10px;
+}
+
+.footer-content h5 {
+    font-family: Poppins-Bold;
+    font-size: 20px;
+    color: var(--blanco);
+    margin: 10px 0px;
+}
+
+.logo2 {
+    width: 65px;
+}
+
+footer p {
+    font-size: 13px;
+    color: var(--blanco);
+}
+
+
+.footer-btn {
+    font-family: Poppins-Bold;
+    font-size: 13px;
+    border: 2px solid var(--verde);
+    border-radius: 10px;
+    padding: 10px 60px;
+    color: var(--blanco);
+    background-color: var(--verde);
+    text-decoration: none;
+    margin: 15px 0px;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    width: 15px;
+}
+
+
+.footer-btn:hover {
+    background-color: var(--blanco);
+    border: 2px solid var(--blanco);
+    color: var(--verde);
+}
+
+.email-text {
+    border-radius: 10px;
+    padding: 10px;
+    font-family: Poppins-Bold;
+    display: flex;
+    align-content: center;
+    border-color: var(--blanco);
+}
+
+.email-text::placeholder {
+    color: rgb(128, 128, 128);
+}
+
+
+@media (max-width:900px){
+    .footer-content {
+        display: flex;
+        flex-direction: column;
+        width: 96%;
+    }
+    .email-text {
+        width: 80vw;
+    }
+}
+
+@media (max-width:1200px){
+    .footer-content{
+        width: 80%;
+    }
+}
